@@ -1,6 +1,8 @@
-Séance 1 (12/12/2026 — installation, mise en route, méthode simple, moyenne pondérée volume, comparaison chainladder et sauvegarde Drive) : 4 h
+Séance 1 — 4 h installation, mise en route, méthode simple, moyenne pondérée volume, comparaison chainladder et sauvegarde Drive) 
 
-Séance 2 (13/12/2026) — Chain-Ladder manuel (02_ldf_cdf_reserves) : Calcul des LDF/CDF, alignement de la diagonale sur 1981–1990 (réserve totale ~52 135,23) et validation face à chainladder avec np.allclose.
-Préparation du dépôt GitHub (.gitignore pour .venv/, requirements.txt) et synthèse des points d'analyse (poids des années récentes, sensibilité de 1990, biais à la baisse si tail = 1 sous-estime la queue). : 3h
+Séance 2 — 3h Chain-Ladder manuel (02_ldf_cdf_reserves) : Calcul des LDF/CDF, alignement de la diagonale sur 1981–1990 (réserve totale ~52 135,23) et validation face à chainladder avec np.allclose.
+Préparation du dépôt GitHub (.gitignore pour .venv/, requirements.txt) et synthèse des points d'analyse (poids des années récentes, sensibilité de 1990, biais à la baisse si tail = 1 sous-estime la queue).
 
-Séance 3 (~3 h 30) : comparaison manuelle vs chainladder sur les courbes de queue (exponential vs inverse power), diagnostics graphiques et sensibilité sur sous-échantillon, puis analyse des réserves par année (1990 et biais d'un tail = 1) et impact de l'exclusion du point (1982, 12) (~1 120,46, soit -2,15 % sur la réserve totale).
+Séance 3 — 3h30 : comparaison manuelle vs chainladder sur les courbes de queue (exponential vs inverse power), diagnostics graphiques et sensibilité sur sous-échantillon, puis analyse des réserves par année (1990 et biais d'un tail = 1) et impact de l'exclusion du point (1982, 12) (~1 120,46, soit -2,15 % sur la réserve totale).
+
+Séance 4 — 2 h : Validation manuelle de sigma_j, analyse du CV et des limites de la loi normale vs lognormale sur raa (bonus inclus).
